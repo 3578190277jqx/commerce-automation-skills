@@ -1,0 +1,4 @@
+interface:
+  display_name: "售后工单分流"
+  short_description: "依据订单状态、物流和诉求整理售后优先级、核查事项及客服回复草稿"
+  default_prompt: "用 $ecom-after-sales 整理这些售后工单，标出需要人工复核的订单并起草回复。"

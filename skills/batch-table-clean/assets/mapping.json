@@ -1,0 +1,11 @@
+{
+  "tables": {
+    "早班.csv": {
+      "columns": {"shop":"店铺","order_id":"订单号","currency":"币种","expected":"预计净回款"}
+    },
+    "晚班.csv": {
+      "columns": {"shop":"Shop","order_id":"Order","currency":"Currency","expected":"Net"}
+    }
+  },
+  "options": {"keys":["shop","order_id","currency"],"required":["expected"]}
+}

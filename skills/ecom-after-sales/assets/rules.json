@@ -1,0 +1,6 @@
+{
+  "options": {
+    "late_days": 3,
+    "extra_keywords": {"missing": ["显示送达但没见到"], "damage": ["磕瘪", "压坏"], "tracking": ["什么时候能到"]}
+  }
+}

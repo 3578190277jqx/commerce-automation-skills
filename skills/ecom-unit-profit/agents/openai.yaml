@@ -1,0 +1,4 @@
+interface:
+  display_name: "单件利润试算"
+  short_description: "拆解优惠、采购、履约和投放成本，计算保本价及目标贡献率所需售价"
+  default_prompt: "用 $ecom-unit-profit 找出促销后亏损的商品，算出保本成交价和目标标价。"

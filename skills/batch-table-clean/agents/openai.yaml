@@ -1,0 +1,4 @@
+interface:
+  display_name: "批量清洗表格"
+  short_description: "将多份 CSV 或 Excel 统一列名，按业务主键去重并隔离冲突行"
+  default_prompt: "用 $batch-table-clean 合并这些导出表，按店铺和订单号去重，把冲突记录单独列出。"

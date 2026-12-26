@@ -1,0 +1,4 @@
+interface:
+  display_name: "库存补货计划"
+  short_description: "按仓库和商品测算断货时间、到货前缺口及满足整箱约束的补货量"
+  default_prompt: "用 $ecom-replenish 根据近两周销量和在途库存，列出需加急的商品和补货建议。"

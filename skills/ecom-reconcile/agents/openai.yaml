@@ -1,0 +1,4 @@
+interface:
+  display_name: "订单回款对账"
+  short_description: "核对订单应收与拆分回款，定位重复流水、退款、少收和待查订单"
+  default_prompt: "用 $ecom-reconcile 对照订单和结算流水，逐币种解释差额，列出要复核的原始行。"

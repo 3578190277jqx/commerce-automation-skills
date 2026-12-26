@@ -1,0 +1,4 @@
+interface:
+  display_name: "商品上架检查"
+  short_description: "按商品资料和店铺规则批量检查标题、规格缺失和待核实的宣传词"
+  default_prompt: "用 $ecom-listing-check 检查这批商品标题，列出缺失规格和需要证据的表述。"

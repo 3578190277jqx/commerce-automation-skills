@@ -1,0 +1,7 @@
+{
+  "tables": {
+    "orders": {"columns": {"expected": "预计净回款"}},
+    "ledger": {"columns": {"txn_id": "流水号", "amount": "流水净额"}}
+  },
+  "options": {"digits": 2, "tolerance": "0.00"}
+}
